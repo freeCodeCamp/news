@@ -192,7 +192,7 @@ jobs:
 
       - name: Post to Google Chat
         if: steps.report.outputs.status != ''
-        uses: freeCodeCamp/infra/.github/actions/notify-chat@027d913d6f38ea37cfdac93e31805a274dd35b3c
+        uses: freeCodeCamp/infra/.github/actions/notify-chat@62701daf148687c57f2eff0df08b6d2dce0fb025
         with:
           webhook: ${{ secrets.GOOGLE_CHAT_WEBHOOK }}
           status: ${{ steps.report.outputs.status }}
