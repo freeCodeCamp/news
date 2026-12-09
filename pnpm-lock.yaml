@@ -249,8 +249,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       globals:
-        specifier: 17.14.0
-        version: 17.14.0
+        specifier: 17.15.0
+        version: 17.15.0
       graceful-fs:
         specifier: 4.2.12
         version: 4.2.12
@@ -2275,8 +2275,8 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   gopd@1.2.0:
@@ -5658,7 +5658,7 @@ snapshots:
   eslint-plugin-cypress@6.4.4(eslint@10.16.0(supports-color@8.1.1)):
     dependencies:
       eslint: 10.16.0(supports-color@8.1.1)
-      globals: 17.14.0
+      globals: 17.15.0
 
   eslint-scope@9.1.2:
     dependencies:
@@ -6000,7 +6000,7 @@ snapshots:
 
   globals@14.0.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   gopd@1.2.0: {}
 
