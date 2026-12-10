@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Generate Crowdin Config
-        uses: freecodecamp/crowdin-action@36a78cbf92f5a6c05a3a32dc8bf434a19a7c59e2 # main
+        uses: freecodecamp/crowdin-action@55d8be257cd62c351493f3d734a14bcb61697466 # main
         env:
           PLUGIN: 'generate-config'
           PROJECT_NAME: 'news'
