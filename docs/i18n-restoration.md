@@ -28,11 +28,11 @@ Do not remove these archives until the organization no longer needs a restoratio
 ## Production restoration
 
 1. Restore `.github/workflows/deploy-i18n.yml` from Git history.
-2. Follow `freeCodeCamp/infra/docs/runbooks/archive/2026-10-15/17-i18n-ghost-decommission.md` to restore Ghost, its database, DNS, firewall, NGINX upstreams, and Tailscale devices.
+2. Follow [the i18n Ghost decommission runbook](https://github.com/freeCodeCamp/infra/blob/4ee3290a41b080f3c466c8c5e64b7cc62ffeabb6/docs/runbooks/archive/2026-10-15/17-i18n-ghost-decommission.md) to restore Ghost, its database, DNS, firewall, NGINX upstreams, and Tailscale devices.
 3. Restore localized services in `freeCodeCamp/infra/docker/swarm/stacks/news/stack-news.yml` if they were removed.
 4. Restore localized News routes and caches in `freeCodeCamp/nginx-config` if they were replaced with redirects or archives.
-5. Recreate the localized DOCR repositories and Algolia indexes if they were retired.
-6. Restore the external six-hour workflow dispatcher and enable the deployment workflow.
+5. Recreate the localized DOCR repositories and Algolia indexes if they were retired. Restore the locale matrix and the templated `repository_name` in `.github/workflows/docr-cleanup.yml` from `git show e5ee05d^:.github/workflows/docr-cleanup.yml`.
+6. Restore the external six-hour workflow dispatcher and enable the deployment workflow. The dispatcher is the `svc-dispatch-news-i18n` service in `freeCodeCamp/infra/docker/swarm/stacks/oncall/stack-oncall.yml`; restore it from `git show 74995f43^:docker/swarm/stacks/oncall/stack-oncall.yml` in the infra repository, with its three rows in `docs/infra-guides/docker-swarm-oncall.md` from the same commit.
 7. Run a manual build and verify each localized URL before re-enabling scheduled deployment.
 
 ### Deployment secret names

@@ -16,11 +16,11 @@ Happy Contributing!
 
 ### Toolchain
 
-Use Node.js 26 (`nvm install && nvm use`) and the exact pnpm version pinned
-in `package.json`:
+Use Node.js 26 (`nvm install && nvm use`) and the pnpm version in the `packageManager` field of
+`package.json`:
 
 ```sh
-npm install --global pnpm@12.17.0
+npm install --global pnpm@<version>
 pnpm install --frozen-lockfile
 ```
 
@@ -44,7 +44,7 @@ New English builds are triggered every three hours, except between UTC 00:00 and
 
 ### Deployment
 
-We deploy the news sites on a private [Docker Swarm cluster](https://github.com/freeCodeCamp/news-docker-swarm-config).
+We deploy the news sites on a private [Docker Swarm cluster](https://github.com/freeCodeCamp/infra/tree/main/docker/swarm/stacks/news).
 
 ### Deployment Status
 
