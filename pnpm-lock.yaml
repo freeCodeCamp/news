@@ -207,8 +207,8 @@ importers:
         specifier: 1.12.16
         version: 1.12.16(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@tryghost/helpers':
-        specifier: 1.1.111
-        version: 1.1.111
+        specifier: 1.1.112
+        version: 1.1.112
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -1218,8 +1218,8 @@ packages:
   '@tryghost/content-api@1.12.16':
     resolution: {integrity: sha512-2CmAL3XPZCTDFw929KpBYIE5jqM46wP9Ff3BD0swWwKrW8RwU1ZVnDNIPP6zgwwRCYLfOQi/tS3lqDU9nA7paQ==}
 
-  '@tryghost/helpers@1.1.111':
-    resolution: {integrity: sha512-Lab1iGpWcxQZ8dYa0CGOF85MgmBCktiARVNqB8y9KnXR1YjSWVOtpVBao7g42qhRxrmmTqTuarVrqkN0e3WgEQ==}
+  '@tryghost/helpers@1.1.112':
+    resolution: {integrity: sha512-SZ8NrJL3Ih6pIIDXQARdR+ZD1+cj1uGp7HnTP3x6T71OZWpay29bWFq1FzURXRuRPl08uPkjwGLJhyw8SIaq/Q==}
 
   '@types/babel__core@7.20.5':
     resolution: {integrity: sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==}
@@ -4944,7 +4944,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@tryghost/helpers@1.1.111':
+  '@tryghost/helpers@1.1.112':
     dependencies:
       lodash-es: 4.18.1
 
