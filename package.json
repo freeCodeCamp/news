@@ -73,7 +73,7 @@
     "@eslint/eslintrc": "3.3.7",
     "@eslint/js": "10.0.1",
     "@fortawesome/free-solid-svg-icons": "7.3.1",
-    "@tryghost/content-api": "1.12.15",
+    "@tryghost/content-api": "1.12.16",
     "@tryghost/helpers": "1.1.111",
     "@types/node": "26.6.11",
     "algoliasearch": "5.65.1",
