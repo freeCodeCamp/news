@@ -264,8 +264,8 @@ importers:
         specifier: 26.7.2
         version: 26.7.2(typescript@5.9.3)
       i18next-fs-backend:
-        specifier: 2.7.3
-        version: 2.7.3
+        specifier: 2.7.4
+        version: 2.7.4
       jest:
         specifier: 30.5.2
         version: 30.5.2(@types/node@26.6.12)(supports-color@8.1.1)
@@ -2380,8 +2380,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  i18next-fs-backend@2.7.3:
-    resolution: {integrity: sha512-VEiKwfe4CYKh2LCOtdEWAIS63Z2Gyus22HDHzuiRzeTqArewBXNOJrX5G8WOZxm9qE1BNj0ejiqPirQoST8DtQ==}
+  i18next-fs-backend@2.7.4:
+    resolution: {integrity: sha512-hNy35/XnZk9rGB2qI6/soOQVLoPChJLc+u3w8uEj4jxovoY7gYvNfFel0hyswI8NJXtBeVxTTYnf0DjdLVhiIQ==}
 
   i18next@26.7.2:
     resolution: {integrity: sha512-RsOY3BeaCDdkk52NeJSFAXELQ2rQXBO/tOub6L8ue2ICPfR/FRDWDOfEDg4xMPd1SqO5goVYQ6i72qWEUB/PPw==}
@@ -6112,7 +6112,7 @@ snapshots:
 
   husky@9.1.7: {}
 
-  i18next-fs-backend@2.7.3: {}
+  i18next-fs-backend@2.7.4: {}
 
   i18next@26.7.2(typescript@5.9.3):
     optionalDependencies:
