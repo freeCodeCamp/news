@@ -75,7 +75,7 @@
     "@fortawesome/free-solid-svg-icons": "7.3.1",
     "@tryghost/content-api": "1.12.16",
     "@tryghost/helpers": "1.1.112",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "algoliasearch": "5.65.1",
     "clean-css": "5.3.3",
     "cross-env": "10.1.0",
