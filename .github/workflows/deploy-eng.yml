@@ -123,9 +123,8 @@ jobs:
       - name: Setup and connect to Tailscale network
         uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
         with:
-          oauth-client-id: ${{ vars.TS_WIF_CLIENT_ID || secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-client-id: ${{ vars.TS_WIF_CLIENT_ID }}
           audience: ${{ vars.TS_WIF_AUDIENCE }}
-          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
           hostname: gha-news-eng-ci-${{ github.run_id }}
           tags: tag:ci
           version: latest
