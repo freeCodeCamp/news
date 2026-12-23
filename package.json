@@ -76,7 +76,7 @@
     "@tryghost/content-api": "1.12.16",
     "@tryghost/helpers": "1.1.112",
     "@types/node": "26.6.12",
-    "algoliasearch": "5.67.0",
+    "algoliasearch": "5.68.0",
     "clean-css": "5.3.3",
     "cross-env": "10.1.0",
     "cypress": "15.21.2",
