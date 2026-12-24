@@ -20,28 +20,6 @@ jobs:
     env:
       BUILD_LANG: ${{ matrix.languages }}
 
-      ALGOLIA_API_KEY: ${{ secrets.ALGOLIA_API_KEY }}
-      ALGOLIA_APP_ID: ${{ secrets.ALGOLIA_APP_ID }}
-
-      CHAT_WEBHOOK_KEY: ${{ secrets.CHAT_WEBHOOK_KEY }}
-      CHAT_WEBHOOK_TOKEN: ${{ secrets.CHAT_WEBHOOK_TOKEN }}
-
-      ENGLISH_GHOST_API_URL: ${{ secrets.ENGLISH_GHOST_API_URL }}
-      ENGLISH_GHOST_API_VERSION: ${{ secrets.ENGLISH_GHOST_API_VERSION }}
-      ENGLISH_GHOST_CONTENT_API_KEY: ${{ secrets.ENGLISH_GHOST_CONTENT_API_KEY }}
-
-      ADS_ENABLED: ${{ secrets.ADS_ENABLED }}
-      GOOGLE_ADSENSE_DATA_AD_CLIENT: ${{ secrets.GOOGLE_ADSENSE_DATA_AD_CLIENT }}
-      GOOGLE_ADSENSE_DATA_AD_SLOT: ${{ secrets.GOOGLE_ADSENSE_DATA_AD_SLOT }}
-
-      HASHNODE_API_URL: ${{ secrets.HASHNODE_API_URL }}
-      ENGLISH_HASHNODE_HOST: ${{ secrets.ENGLISH_HASHNODE_HOST }}
-
-      DO_OBJECT_STORAGE_KEY_ID: ${{ secrets.DO_OBJECT_STORAGE_KEY_ID }}
-      DO_OBJECT_STORAGE_SECRET: ${{ secrets.DO_OBJECT_STORAGE_SECRET }}
-
-      POSTS_PER_PAGE: ${{ secrets.POSTS_PER_PAGE }}
-
       SITE_DOMAIN: freecodecamp.${{ matrix.site_tlds }}
 
       LOCALE_FOR_UI: ${{ matrix.languages }}
@@ -78,6 +56,21 @@ jobs:
           }
         env:
           NODE_ENV: production
+          ALGOLIA_API_KEY: ${{ secrets.ALGOLIA_API_KEY }}
+          ALGOLIA_APP_ID: ${{ secrets.ALGOLIA_APP_ID }}
+          CHAT_WEBHOOK_KEY: ${{ secrets.CHAT_WEBHOOK_KEY }}
+          CHAT_WEBHOOK_TOKEN: ${{ secrets.CHAT_WEBHOOK_TOKEN }}
+          ENGLISH_GHOST_API_URL: ${{ secrets.ENGLISH_GHOST_API_URL }}
+          ENGLISH_GHOST_API_VERSION: ${{ secrets.ENGLISH_GHOST_API_VERSION }}
+          ENGLISH_GHOST_CONTENT_API_KEY: ${{ secrets.ENGLISH_GHOST_CONTENT_API_KEY }}
+          ADS_ENABLED: ${{ secrets.ADS_ENABLED }}
+          GOOGLE_ADSENSE_DATA_AD_CLIENT: ${{ secrets.GOOGLE_ADSENSE_DATA_AD_CLIENT }}
+          GOOGLE_ADSENSE_DATA_AD_SLOT: ${{ secrets.GOOGLE_ADSENSE_DATA_AD_SLOT }}
+          HASHNODE_API_URL: ${{ secrets.HASHNODE_API_URL }}
+          ENGLISH_HASHNODE_HOST: ${{ secrets.ENGLISH_HASHNODE_HOST }}
+          DO_OBJECT_STORAGE_KEY_ID: ${{ secrets.DO_OBJECT_STORAGE_KEY_ID }}
+          DO_OBJECT_STORAGE_SECRET: ${{ secrets.DO_OBJECT_STORAGE_SECRET }}
+          POSTS_PER_PAGE: ${{ secrets.POSTS_PER_PAGE }}
 
       - name: Annotate build failure
         if: failure() && steps.build.outcome == 'failure'
