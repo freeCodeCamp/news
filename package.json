@@ -86,7 +86,7 @@
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-cypress": "6.4.4",
     "eslint-utils": "3.0.0",
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "get-video-id": "4.2.0",
     "globals": "17.15.1",
     "graceful-fs": "4.2.12",
